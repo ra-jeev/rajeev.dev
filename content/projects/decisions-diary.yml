@@ -1,10 +1,10 @@
 title: Decisions Diary
-description: iOS app that remembers why you made a decision. Speak or type one messy paragraph, and it checks your reasons hold together before you start, then brings them back when it is time to review.
+description: Decision journal for iPhone. Talk a choice through, let a coach check the plan for gaps, seal it, then track the habits and milestones that carry it and review it later.
 date: "2026-09-26"
 status: live
 category: shipped
 liveUrl: https://decisionsdiary.com
-storeUrl: https://apps.apple.com/us/app/decisions-diary/id6811295290
+storeUrl: https://apps.apple.com/us/app/decision-maker-decisionsdiary/id6811295290
 tags:
   - iOS
   - SwiftUI
