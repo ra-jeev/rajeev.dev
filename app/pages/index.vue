@@ -142,7 +142,7 @@ useHead({
           :key="project.title"
           class="border-t border-zinc-200 pt-5 dark:border-zinc-800"
         >
-          <div class="flex items-start justify-between gap-3">
+          <div class="flex flex-wrap items-start justify-between gap-3">
             <h3 class="flex min-w-0 items-center gap-2 font-semibold text-zinc-950 dark:text-zinc-100">
               {{ project.title }}
               <a

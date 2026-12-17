@@ -7,6 +7,8 @@ defineProps<{
     repoUrl?: string
     liveUrl?: string
     storeUrl?: string
+    iosStoreUrl?: string
+    androidStoreUrl?: string
     writeupUrl?: string
     tags?: string[]
   }
@@ -15,7 +17,7 @@ defineProps<{
 
 <template>
   <article class="rounded-lg border border-zinc-200 bg-white/55 p-5 transition hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900/25 dark:hover:border-zinc-700">
-    <div class="flex items-start justify-between gap-3">
+    <div class="flex flex-wrap items-start justify-between gap-3">
       <h3 class="flex min-w-0 items-center gap-2 text-lg font-semibold leading-snug text-zinc-950 dark:text-zinc-100">
         {{ project.title }}
         <a

@@ -3,6 +3,8 @@ defineProps<{
   project: {
     repoUrl?: string
     storeUrl?: string
+    iosStoreUrl?: string
+    androidStoreUrl?: string
     writeupUrl?: string
   }
 }>()
@@ -32,6 +34,24 @@ defineProps<{
     >
       <Icon name="lucide:smartphone" class="size-4" />
     </a>
+    <a
+      v-if="project.iosStoreUrl"
+      :href="project.iosStoreUrl"
+      target="_blank"
+      rel="noopener noreferrer"
+      title="App Store"
+      aria-label="Open iPhone App Store listing"
+      class="inline-flex h-8 items-center justify-center rounded-md border border-zinc-200 px-2 text-xs font-medium text-zinc-600 no-underline transition hover:border-zinc-300 hover:text-zinc-950 dark:border-zinc-800 dark:text-zinc-400 dark:hover:border-zinc-700 dark:hover:text-white"
+    >iOS</a>
+    <a
+      v-if="project.androidStoreUrl"
+      :href="project.androidStoreUrl"
+      target="_blank"
+      rel="noopener noreferrer"
+      title="Google Play"
+      aria-label="Open Android Google Play listing"
+      class="inline-flex h-8 items-center justify-center rounded-md border border-zinc-200 px-2 text-xs font-medium text-zinc-600 no-underline transition hover:border-zinc-300 hover:text-zinc-950 dark:border-zinc-800 dark:text-zinc-400 dark:hover:border-zinc-700 dark:hover:text-white"
+    >Android</a>
     <NuxtLink
       v-if="project.writeupUrl"
       :to="project.writeupUrl"

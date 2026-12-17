@@ -1,9 +1,10 @@
 title: Shri Ram Shalaka
-description: Bilingual Shri Ram Shalaka Prashnavali app for devotional guidance, available as a PWA and on the Play Store.
+description: Bilingual Shri Ram Shalaka Prashnavali app for devotional guidance, available on the web, iPhone, and Android.
 status: live
 category: shipped
 liveUrl: https://shriramshalaka.com/en
-storeUrl: https://play.google.com/store/apps/details?id=com.shriramshalaka.app
+iosStoreUrl: https://apps.apple.com/app/id6810261198
+androidStoreUrl: https://play.google.com/store/apps/details?id=com.shriramshalaka.app
 tags:
   - Nuxt
   - PWA

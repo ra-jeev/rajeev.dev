@@ -1,10 +1,12 @@
 title: GoldRoad
-description: Daily number-path puzzle with a Classic and an Expedition road each day. Now runs on Nuxt 4 and Cloudflare D1, after starting out on React and MongoDB.
+description: Daily number-path puzzle with a Classic and an Expedition road each day, available on the web, iPhone, and Android. Also playable on Reddit with separate daily roads.
 date: "2022-12-13"
 status: live
 category: shipped
 repoUrl: https://github.com/ra-jeev/goldroad
 liveUrl: https://playgoldroad.com
+iosStoreUrl: https://apps.apple.com/app/id6838678223
+androidStoreUrl: https://play.google.com/store/apps/details?id=com.playgoldroad.android
 writeupUrl: /creating-daily-puzzle-game-with-react-mongodb-gcp-cloud-run
 tags:
   - Nuxt

@@ -5,6 +5,7 @@ status: live
 category: shipped
 liveUrl: https://decisionsdiary.com
 storeUrl: https://apps.apple.com/us/app/decision-maker-decisionsdiary/id6811295290
+writeupUrl: /building-decisions-diary-decision-journal-iphone
 tags:
   - iOS
   - SwiftUI

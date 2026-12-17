@@ -32,6 +32,8 @@ export default defineContentConfig({
         repoUrl: z.string().url().optional(),
         liveUrl: z.string().url().optional(),
         storeUrl: z.string().url().optional(),
+        iosStoreUrl: z.string().url().optional(),
+        androidStoreUrl: z.string().url().optional(),
         writeupUrl: z.string().optional(),
         tags: z.array(z.string()).default([]),
         featured: z.boolean().default(false),
