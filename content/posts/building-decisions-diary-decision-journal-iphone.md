@@ -3,6 +3,7 @@ title: "The app I built for all the decisions I never finished"
 description: "I start things and leave them. So I built an iPhone app that asks why now, what keeps stopping me, and what would tell me I was wrong."
 date: "2026-12-17"
 slug: "building-decisions-diary-decision-journal-iphone"
+cover: "/images/posts/building-decisions-diary-decision-journal-iphone/cover.png"
 tags:
   - "ios"
   - "swiftui"
