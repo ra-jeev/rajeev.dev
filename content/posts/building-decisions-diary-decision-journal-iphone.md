@@ -4,6 +4,7 @@ description: "I start things and leave them. So I built an iPhone app that asks 
 date: "2026-12-17"
 slug: "building-decisions-diary-decision-journal-iphone"
 cover: "/images/posts/building-decisions-diary-decision-journal-iphone/decisions-diary-cover.webp"
+coverAlt: "An iPhone displaying the Decisions Diary seal screen beside a notebook, pen, and wax seal."
 tags:
   - "ios"
   - "swiftui"

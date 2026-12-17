@@ -1,5 +1,12 @@
 import tailwindcss from '@tailwindcss/vite'
 
+const legacyTags = [
+  'webdev', '1password-hackathon', 'shell', 'nuxtui', 'nuxt', '2articles1week',
+  'claudeai', 'apis', 'vscode-extensions', 'buildwith1password', '1password',
+  'outerbase', 'gmail', 'mindsdb', 'bun', 'appwrite', 'markdown', 'chatgpt',
+  'typescript', 'ai', 'nuxthub',
+]
+
 export default defineNuxtConfig({
   modules: [
     'nitro-cloudflare-dev',
@@ -41,6 +48,14 @@ export default defineNuxtConfig({
     sitemapsPathPrefix: '/sitemap',
   },
   routeRules: {
+    ...Object.fromEntries(legacyTags.map(tag => [
+      `/tag/${tag}`,
+      { redirect: { to: `/blog?tag=${encodeURIComponent(tag)}`, statusCode: 301 } },
+    ])),
+    '/page/about': { redirect: { to: '/about', statusCode: 301 } },
+    '/solve-puzzle-game-using-python-multiprocessing': {
+      redirect: { to: '/using-python-multiprocessing-to-optimize-puzzle-solving', statusCode: 301 },
+    },
     '/series/python-turtle-puzzle-game': {
       redirect: {
         to: '/creating-puzzle-game-using-python-turtle-1',
@@ -59,8 +74,6 @@ export default defineNuxtConfig({
         { property: 'og:type', content: 'website' },
         { property: 'og:locale', content: 'en_US' },
         { property: 'og:image', content: 'https://rajeev.dev/og.png' },
-        { property: 'og:image:width', content: '1200' },
-        { property: 'og:image:height', content: '630' },
         { property: 'og:image:alt', content: 'Rajeev R Sharma — I build useful web apps and write about the decisions behind them.' },
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:site', content: '@ra_jeeves' },

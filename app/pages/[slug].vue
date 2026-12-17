@@ -34,6 +34,7 @@ useSeoMeta({
   ogTitle: () => post.value?.title || undefined,
   ogDescription: () => post.value?.description || undefined,
   ogImage: () => coverUrl.value,
+  ogImageAlt: () => coverUrl.value ? (post.value?.coverAlt || post.value?.title) : undefined,
   ogType: 'article',
   ogUrl: () => canonicalUrl.value,
   articlePublishedTime: () => post.value?.date || undefined,
@@ -101,7 +102,7 @@ useHead({
     <CoverImage
       v-if="post.cover"
       :src="post.cover"
-      :alt="post.title"
+      :alt="post.coverAlt || post.title"
       class="mt-8 aspect-40/21 max-h-130 w-full rounded-md border border-zinc-200 bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-900"
       loading="eager"
     />
